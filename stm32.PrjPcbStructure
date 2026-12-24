@@ -1,0 +1,8 @@
+Record=TopLevelDocument|FileName=sheet2.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=sheet3.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=sheet4.SchDoc|SheetNumber=4
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=Sheet5.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=Sheet6.SchDoc|SheetNumber=6
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=Sheet7.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=Sheet8.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=sheet2.SchDoc|FileName=STM32.SchDoc|SheetNumber=1

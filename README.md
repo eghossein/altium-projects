@@ -17,8 +17,8 @@ designed two pcb s include mcu with no drc errors. A_Z
 
 ## Design Highlights
 - ESP32-based hardware design
-- - ESP32-based hardware design
-_EMC/EMI
+-  STM32-based hardware design
+-  EMC/EMI
 - USB-C interface
 4_LAYERS
 

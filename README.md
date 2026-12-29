@@ -1,7 +1,7 @@
 # ESP32 USB-C PCB Design
 
 ## Project Overview
-This project focuses on the schematic design and PCB la
+designed two pcb s include mcu with no drc errors. A_Z
 
 ## Design Software
 - Altium Designer
@@ -17,9 +17,10 @@ This project focuses on the schematic design and PCB la
 
 ## Design Highlights
 - ESP32-based hardware design
+- - ESP32-based hardware design
+_EMC/EMI
 - USB-C interface
-- Schematic capture and PCB layout
-
+4_LAYERS
 
 
 ## Author

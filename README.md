@@ -1,7 +1,7 @@
 # ESP32 USB-C PCB Design
 
 ## Project Overview
-This project focuses on the schematic design and PCB layout of an ESP32-based electronic board with a USB-C interface.
+This project focuses on the schematic design and PCB la
 
 ## Design Software
 - Altium Designer
